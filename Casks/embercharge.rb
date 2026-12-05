@@ -1,6 +1,6 @@
 cask "embercharge" do
-  version "2.6"
-  sha256 "df8a6606a07add445a4124c59ce6bcd32c9cbc7acfd2d484aef7b4105df5adb3"
+  version "2.6.1"
+  sha256 "70ec36045229f839a0bb49e8138f4813f7ff30135fe99dc238cf7ec4044581cb"
 
   url "https://github.com/cha-afk/Embercharge/releases/download/v#{version}/Embercharge-#{version}.dmg"
   name "Embercharge"
